@@ -7,6 +7,6 @@ export default {
         commit('REMOVE_TODO', payload)
     },
     toggleTodo({commit}, payload) {
-        commit('COMPLETE_TODO', payload)
+        commit('TOGGLE_TODO', payload)
     }
 }
