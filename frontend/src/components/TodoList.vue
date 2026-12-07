@@ -1,6 +1,6 @@
 <template>
     <v-list>
-        <v-list-tile v-for="item in items" :key="item.title" @click="">
+        <v-list-tile v-for="item in items" :key="item.id" @click="">
             <v-list-tile-action>
                 <v-checkbox v-model="item.completed"></v-checkbox>
             </v-list-tile-action>

@@ -3,6 +3,7 @@ import Vue from 'vue';
 export default {
         ADD_TODO(state, payload) {
             state.todos.push({
+                id: state.nextId++,
                 body: payload,
                 completed: false
             })
